@@ -1,0 +1,50 @@
+[
+  {
+    "id": "talk1",
+    "title": "Introduction to AI in Software Engineering",
+    "speakers": ["Alice Johnson"],
+    "categories": ["AI", "Software Engineering"],
+    "duration": 60,
+    "description": "An overview of how Artificial Intelligence is transforming various aspects of software development, from code generation to automated testing."
+  },
+  {
+    "id": "talk2",
+    "title": "Leveraging Serverless Architectures with Node.js",
+    "speakers": ["Bob Williams", "Carol Davis"],
+    "categories": ["Cloud", "Node.js", "Serverless"],
+    "duration": 60,
+    "description": "Explore the benefits and challenges of building scalable applications using serverless functions and Node.js."
+  },
+  {
+    "id": "talk3",
+    "title": "Frontend Frameworks: A Deep Dive into React",
+    "speakers": ["David Miller"],
+    "categories": ["Frontend", "React"],
+    "duration": 60,
+    "description": "A comprehensive look at React, covering hooks, context API, and best practices for building modern web interfaces."
+  },
+  {
+    "id": "talk4",
+    "title": "Securing Your Web Applications",
+    "speakers": ["Eve Brown"],
+    "categories": ["Security", "Web Development"],
+    "duration": 60,
+    "description": "Learn common security vulnerabilities in web applications and how to implement effective countermeasures."
+  },
+  {
+    "id": "talk5",
+    "title": "Data Visualization with D3.js",
+    "speakers": ["Frank White", "Grace Green"],
+    "categories": ["Data Science", "JavaScript", "Visualization"],
+    "duration": 60,
+    "description": "Master the art of creating interactive and stunning data visualizations using the powerful D3.js library."
+  },
+  {
+    "id": "talk6",
+    "title": "DevOps Best Practices for Continuous Delivery",
+    "speakers": ["Harry Black"],
+    "categories": ["DevOps", "CI/CD"],
+    "duration": 60,
+    "description": "Understand key DevOps principles and tools to streamline your software delivery pipeline and achieve continuous integration and deployment."
+  }
+]
